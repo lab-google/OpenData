@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-30T07:25:53.482130+00:00",
+  "generated_at": "2026-12-31T07:30:56.717669+00:00",
   "parcel_count": 421038,
-  "radar_count": 148531,
+  "radar_count": 148524,
   "ownership_observation_count": 891,
   "public_land_parcel_count": 147930,
-  "cadastral_cleanup_parcel_count": 19,
+  "cadastral_cleanup_parcel_count": 11,
   "zoning_join_count": 420700,
   "far_bcr_join_count": 218184,
   "public_land_join_rows": 147930,
-  "cleanup_join_rows": 20,
+  "cleanup_join_rows": 11,
   "sources": {
     "land_value": {
       "bytes": 21251565,
@@ -79,8 +79,8 @@
       ]
     },
     "cadastral_cleanup": {
-      "bytes": 7647,
-      "rows": 65,
+      "bytes": 3528,
+      "rows": 33,
       "encoding": "utf-8-sig/strict",
       "page": "https://data.gov.tw/dataset/145830",
       "url": "https://data.taipei/api/dataset/d1a8a4b8-f389-498b-a9bc-d93b64f2c2a9/resource/9f996b76-47e6-449c-9d0a-346cdc21bb42/download",
